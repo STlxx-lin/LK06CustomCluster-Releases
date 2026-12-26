@@ -1,0 +1,11 @@
+{
+  "versionCode": 10501,
+  "versionName": "1.5.1",
+  "tagName": "v1.5.1",
+  "apkName": "LK06CustomCluster-v1.5.1.apk",
+  "apkUrl": "https://github.com/STlxx-lin/LK06CustomCluster-Releases/releases/download/v1.5.1/LK06CustomCluster-v1.5.1.apk",
+  "sha256": "c5b9c98714ccc938d3e1bfe3172b791ec72e918d8ea7719b405db2c4b178a394",
+  "sizeBytes": 28136234,
+  "publishedAt": "2026-12-26T11:02:30Z",
+  "releaseNotes": "- release: v1.5.1 - 修复升级或重连推流时DFE在onSucceed后因握手期重复lockCanvas导致的阻塞与锁死问题；升级Bridge前先通过29610优雅停止旧会话释放AMP通道并新增JVM ShutdownHook；DimMapBridge复用已创建虚拟屏避免反复切换推流损耗11号屏 (b007255)\n- fix(bridge): 消除DFE握手期间lockCanvas死锁、升级前优雅停止旧Bridge并保活DimActivity虚拟屏 (651dbda)\n- docs: record v1.5.0 release and dual custom cluster engines (762e05a)"
+}
