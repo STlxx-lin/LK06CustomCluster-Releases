@@ -1,0 +1,11 @@
+{
+  "versionCode": 10701,
+  "versionName": "1.7.1",
+  "tagName": "v1.7.1",
+  "apkName": "LK06CustomCluster-v1.7.1.apk",
+  "apkUrl": "https://github.com/STlxx-lin/LK06CustomCluster-Releases/releases/download/v1.7.1/LK06CustomCluster-v1.7.1.apk",
+  "sha256": "a9421f77730f63d9093fe1d8c4ec4ad11fd406cca6630fc18522443a56923d2f",
+  "sizeBytes": 28787257,
+  "publishedAt": "2026-12-31T07:52:21Z",
+  "releaseNotes": "- release: v1.7.1 - 修复DimActivity误落中控Display#0与仪表地图卡死问题，修复主驾安全带警示灯反相 (1bfee06)"
+}
